@@ -820,6 +820,8 @@ If a paper spans multiple themes, it appears once under its primary contribution
   Chenhao Yi, Jiaoyang Chen, Yue Wu, Yiling Wu, Dongmei Jiang, Yaowei Wang, Qingming Huang, Shuhui Wang
 - Disco-LoRA: Disentangled Composition of Content, Style, and Motion for Multi-concept Video Customization | [ACM Multimedia 2026](https://2026.acmmm.org/site/technical-programme.html) | [Paper](https://arxiv.org/abs/2606.26668) \
   Xuancheng Xu, Gengyun Jia, Bingkun Bao
+- LEGO: LoRA-Enabled Generator-Oriented Framework for Synthetic Image Detection | [ACM Multimedia 2026](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf) \
+  Yutong Xiao, Ran Ran, Jiwei Wei, Shuchang Zhou, Ke Liu, Zheng Ziqiang, Caiyan Qin
 
 ### c. Multimodal and Vision-Language
 

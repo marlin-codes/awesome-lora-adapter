@@ -64,6 +64,7 @@ We will keep updating this repository with recent conference papers and notewort
 
 ## Latest Update
 
+- **2026-11-22:** Add one ACM Multimedia 2026 main-conference LoRA paper verified against the official programme.
 - **2026-11-15:** Backfill one Findings of EMNLP 2026 paper on continual learning.
 - **2026-11-01:** Add four verified EMNLP and DCASE 2026 papers, including the newly published EMNLP Industry Track and DCASE workshop proceedings; update TaRA to its official EMNLP record.
 - **2026-10-25:** Add eight LoRA/adapter papers from the newly released ACL Anthology records for EMNLP 2026 main and Findings.
@@ -343,6 +344,9 @@ We will keep updating this repository with recent conference papers and notewort
    *Yukai Ding, Chuang Hu, Fangcheng Fu, Xinyan Li, Susie X Rao, Shanshan Feng, Hao Wang, Xiao Yan, Jiawei Jiang*
 
 **ACM Multimedia 2026**
+
+1. [LEGO: LoRA-Enabled Generator-Oriented Framework for Synthetic Image Detection](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf), ACM Multimedia 2026 \
+   *Yutong Xiao, Ran Ran, Jiwei Wei, Shuchang Zhou, Ke Liu, Zheng Ziqiang, Caiyan Qin*
 
 1. [SDO: Subspace Deconflicting Operator for Multi-Adapter Composition](https://2026.acmmm.org/site/technical-programme.html), ACM Multimedia 2026 \
    *Zhongsheng Wang, Zhedong Lin, Qian Liu, Xinyu Zhang, Jiamou Liu*
