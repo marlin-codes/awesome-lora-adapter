@@ -187,6 +187,8 @@ If a paper spans multiple themes, it appears once under its primary contribution
 
 **(iii) Adaptive Rank Allocation and Routing**
 
+- Bayesian Sparse Low-Rank Adaptation for Large Language Model Uncertainty Estimation | [EMNLP 2026](https://aclanthology.org/2026.emnlp-main.328/) \
+  Jijie Zhang, Zhe Ren, Quan Zhang, Dandan Guo
 - TLoRA: Task-aware Low Rank Adaptation of Large Language Models | [ACL 2026](https://aclanthology.org/2026.acl-long.1348/) \
   Weicheng Lin, Yi Zhang, Jiawei Dang, Liang-Jie Zhang
 - LeLoRA: Learnable Low-Rank Adaptation of Large Language Models | [ACL 2026](https://aclanthology.org/2026.acl-long.1628/) \
