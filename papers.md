@@ -465,6 +465,8 @@ If a paper spans multiple themes, it appears once under its primary contribution
   Yuanhe Zhang, Fanghui Liu, Yudong Chen
 - Text-to-LoRA: Instant Transformer Adaption | [ICML 2025](https://openreview.net/forum?id=zWskCdu3QA) | [Code](https://github.com/SakanaAI/text-to-lora) \
   Rujikorn Charakorn, Edoardo Cetin, Yujin Tang, Robert Tjarko Lange
+- Program-as-Weights: A Programming Paradigm for Fuzzy Functions | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/149479) | [Code](https://github.com/programasweights/programasweights-python) \
+  Wentao Zhang, Liliana Hotsko, Woojeong Kim, Pengyu Nie, Stuart Shieber, Yuntian Deng
 - PRISM: Prompt Representation Internalization via Selective Compression into LoRA Weights | [EMNLP 2026](https://aclanthology.org/2026.emnlp-main.2431/) \
   Eshita Jha, Mingxian Wang, Andrei Barbu, Chetan Aggarwal
 - Cross-Version 𝛥-Transfer of QLoRA-Trained Adapters | [EMNLP 2026](https://aclanthology.org/2026.emnlp-main.1332/) \
