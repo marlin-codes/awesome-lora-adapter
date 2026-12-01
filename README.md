@@ -344,6 +344,9 @@ We will keep updating this repository with recent conference papers and notewort
 1. [FELPS: Fair and Efficient Scheduling for Multi-LoRA Serving System](https://neurips.cc/virtual/2026/poster/149434), NeurIPS 2026 \
    *Yukai Ding, Chuang Hu, Fangcheng Fu, Xinyan Li, Susie X Rao, Shanshan Feng, Hao Wang, Xiao Yan, Jiawei Jiang*
 
+1. [Program-as-Weights: A Programming Paradigm for Fuzzy Functions](https://neurips.cc/virtual/2026/poster/149479), NeurIPS 2026 \
+   *Wentao Zhang, Liliana Hotsko, Woojeong Kim, Pengyu Nie, Stuart Shieber, Yuntian Deng*
+
 **ACM Multimedia 2026**
 
 1. [LEGO: LoRA-Enabled Generator-Oriented Framework for Synthetic Image Detection](https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf), ACM Multimedia 2026 \
