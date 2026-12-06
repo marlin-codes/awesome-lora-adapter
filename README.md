@@ -64,6 +64,7 @@ We will keep updating this repository with recent conference papers and notewort
 
 ## Latest Update
 
+- **2026-12-06:** Backfill one EMNLP 2026 paper on document LoRA memory and KV-cache compression.
 - **2026-11-30:** Backfill one EMNLP 2026 main-conference paper on Bayesian sparse LoRA and uncertainty estimation.
 - **2026-11-22:** Add one ACM Multimedia 2026 main-conference LoRA paper verified against the official programme.
 - **2026-11-15:** Backfill one Findings of EMNLP 2026 paper on continual learning.
@@ -385,6 +386,9 @@ We will keep updating this repository with recent conference papers and notewort
    *Wenhan Hu, Zhe Wang, Gang Yan*
 
 **EMNLP 2026**
+
+1. [Rethinking LoRA Memory Through the Lens of KV Cache Compression](https://aclanthology.org/2026.emnlp-main.733/), EMNLP 2026 \
+   *Chunsheng Zuo, Liaoyaqi Wang, William Jurayj, William Fleshman, Benjamin Van Durme*
 
 1. [Bayesian Sparse Low-Rank Adaptation for Large Language Model Uncertainty Estimation](https://aclanthology.org/2026.emnlp-main.328/), EMNLP 2026 \
    *Jijie Zhang, Zhe Ren, Quan Zhang, Dandan Guo*

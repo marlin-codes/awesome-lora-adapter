@@ -494,6 +494,8 @@ If a paper spans multiple themes, it appears once under its primary contribution
   Dongqi Pu, Vera Demberg
 - Doc-to-LoRA: Learning to Instantly Internalize Contexts | [ICML 2026](https://icml.cc/virtual/2026/poster/62227) \
   Rujikorn Charakorn, Edoardo Cetin, Shinnosuke Uesaka, Robert Lange
+- Rethinking LoRA Memory Through the Lens of KV Cache Compression | [EMNLP 2026](https://aclanthology.org/2026.emnlp-main.733/) \
+  Chunsheng Zuo, Liaoyaqi Wang, William Jurayj, William Fleshman, Benjamin Van Durme
 
 ### c. Continual and Lifelong Adaptation
 
