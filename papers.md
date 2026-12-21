@@ -328,6 +328,8 @@ If a paper spans multiple themes, it appears once under its primary contribution
   Guy Bilitski, Kfir Bar, Shai Fine
 - A Margin Perspective on LoRA: Robustness to Catastrophic Forgetting and Adapter Merging (MaLoRA) | [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/155103) \
   Ziqing Xu, Hancheng Min, Lachlan MacDonald, Salma Tarmoun, Enrique Mallada, Weijie Su, Rene Vidal
+- Not All Attention Weights Interfere Alike: A Role-Aware Analysis of LoRA Merging | [ECCV 2026 Workshop](https://arxiv.org/abs/2612.30167) \
+  Yuma Sano, Takashi Matsubara
 
 ## 2. Adaptation Settings and Systems
 
